@@ -140,20 +140,20 @@ Subject status: **In progress** · [Subject index](../../docs/01-computer-scienc
 
 ### 2.3 Mathematical logic
 
-10 topics · 0 drafted or better
+10 topics · 10 drafted or better
 
 | ID | Topic | Documented in / planned location | Status |
 | --- | --- | --- | --- |
-| `02.03.01` | Propositional logic | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/` | Not started |
-| `02.03.02` | Predicate logic | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/` | Not started |
-| `02.03.03` | First-order logic | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/` | Not started |
-| `02.03.04` | Quantifiers | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/` | Not started |
-| `02.03.05` | Logical equivalence | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/` | Not started |
-| `02.03.06` | Proof techniques | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/` | Not started |
-| `02.03.07` | Direct proof | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/` | Not started |
-| `02.03.08` | Contradiction | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/` | Not started |
-| `02.03.09` | Contrapositive | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/` | Not started |
-| `02.03.10` | Formal reasoning | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/` | Not started |
+| `02.03.01` | Propositional logic | [Propositional Logic and Logical Equivalence](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/01-propositional-logic-and-logical-equivalence.md) | Drafted |
+| `02.03.02` | Predicate logic | [Predicate Logic, Quantifiers and First-Order Logic](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/02-predicate-logic-quantifiers-and-first-order-logic.md) | Drafted |
+| `02.03.03` | First-order logic | [Predicate Logic, Quantifiers and First-Order Logic](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/02-predicate-logic-quantifiers-and-first-order-logic.md) | Drafted |
+| `02.03.04` | Quantifiers | [Predicate Logic, Quantifiers and First-Order Logic](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/02-predicate-logic-quantifiers-and-first-order-logic.md) | Drafted |
+| `02.03.05` | Logical equivalence | [Propositional Logic and Logical Equivalence](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/01-propositional-logic-and-logical-equivalence.md) | Drafted |
+| `02.03.06` | Proof techniques | [Proof Techniques and Formal Reasoning](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/03-proof-techniques-and-formal-reasoning.md) | Drafted |
+| `02.03.07` | Direct proof | [Proof Techniques and Formal Reasoning](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/03-proof-techniques-and-formal-reasoning.md) | Drafted |
+| `02.03.08` | Contradiction | [Proof Techniques and Formal Reasoning](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/03-proof-techniques-and-formal-reasoning.md) | Drafted |
+| `02.03.09` | Contrapositive | [Proof Techniques and Formal Reasoning](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/03-proof-techniques-and-formal-reasoning.md) | Drafted |
+| `02.03.10` | Formal reasoning | [Proof Techniques and Formal Reasoning](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/03-proof-techniques-and-formal-reasoning.md) | Drafted |
 
 ### 2.4 Graph theory
 

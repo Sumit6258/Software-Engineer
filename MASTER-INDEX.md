@@ -6,7 +6,7 @@ Navigation across the entire library: all 15 parts, all 64 numbered subject area
 
 **Quick links:** [Start here](START-HERE.md) · [Learning paths](LEARNING-PATHS.md) · [Knowledge graph](KNOWLEDGE-GRAPH.md) · [Coverage matrix](curriculum/coverage-matrix.md) · [Progress](PROGRESS.md)
 
-**State:** 70 of 3032 subject topics have a drafted lesson.
+**State:** 80 of 3032 subject topics have a drafted lesson.
 
 ## [Part I — Computer Science Foundations](docs/01-computer-science-foundations/index.md)
 
@@ -50,7 +50,10 @@ Navigation across the entire library: all 15 parts, all 64 numbered subject area
     - [Sequences, Permutations and Combinations](docs/01-computer-science-foundations/02-mathematics-for-computer-science/02-discrete-mathematics/02-sequences-permutations-and-combinations.md) *(Drafted)*
     - [Mathematical Induction and Recurrence Relations](docs/01-computer-science-foundations/02-mathematics-for-computer-science/02-discrete-mathematics/03-induction-and-recurrence-relations.md) *(Drafted)*
     - [The Pigeonhole Principle and Inclusion-Exclusion](docs/01-computer-science-foundations/02-mathematics-for-computer-science/02-discrete-mathematics/04-pigeonhole-and-inclusion-exclusion.md) *(Drafted)*
-  - Chapter 3: Mathematical logic *(planned)*
+  - [Chapter 3: Mathematical logic](docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/index.md)
+    - [Propositional Logic and Logical Equivalence](docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/01-propositional-logic-and-logical-equivalence.md) *(Drafted)*
+    - [Predicate Logic, Quantifiers and First-Order Logic](docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/02-predicate-logic-quantifiers-and-first-order-logic.md) *(Drafted)*
+    - [Proof Techniques and Formal Reasoning](docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/03-proof-techniques-and-formal-reasoning.md) *(Drafted)*
   - Chapter 4: Graph theory *(planned)*
   - Chapter 5: Linear algebra *(planned)*
   - Chapter 6: Probability *(planned)*

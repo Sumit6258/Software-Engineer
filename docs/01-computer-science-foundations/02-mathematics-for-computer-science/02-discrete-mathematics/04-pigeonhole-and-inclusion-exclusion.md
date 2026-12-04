@@ -419,5 +419,5 @@ print("9.", f"{2 ** 64 + 1:,}", round(math.sqrt(2 * math.log(2) * 2 ** 64) / 1e9
 
 ## Navigation
 
-**Previous:** [Mathematical Induction and Recurrence Relations](03-induction-and-recurrence-relations.md) · **Up:** [Chapter 2: Discrete mathematics](index.md) · **Next:** [subject index](../index.md)
+**Previous:** [Mathematical Induction and Recurrence Relations](03-induction-and-recurrence-relations.md) · **Up:** [Chapter 2: Discrete mathematics](index.md) · **Next:** [Propositional Logic and Logical Equivalence](../03-mathematical-logic/01-propositional-logic-and-logical-equivalence.md)
 <!-- END FOOTER -->

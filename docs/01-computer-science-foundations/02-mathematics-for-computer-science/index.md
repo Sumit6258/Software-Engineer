@@ -9,7 +9,7 @@ subject: 2
 
 > [Home](../../../README.md) › [Part I — Computer Science Foundations](../index.md) › Subject 2
 
-- **Status:** In progress (19 of 101 syllabus topics have a drafted lesson)
+- **Status:** In progress (29 of 101 syllabus topics have a drafted lesson)
 - **Source tags:** Beginner → Research level
 - **Syllabus size:** 10 chapters, 101 topics
 
@@ -43,7 +43,7 @@ flowchart TD
     classDef dr fill:#e8f5e9,stroke:#2e7d32,color:#1b2a1d;
     class C1 dr;
     class C2 dr;
-    class C3 ns;
+    class C3 dr;
     class C4 ns;
     class C5 ns;
     class C6 ns;
@@ -107,22 +107,26 @@ Chapter index: [Chapter 2](02-discrete-mathematics/index.md)
 
 ### Chapter 3: Mathematical logic
 
-10 topics · status: **Not started**
+10 topics · status: **Drafted**
 
-*Planned location:* `docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/`. No lessons yet.
+Chapter index: [Chapter 3](03-mathematical-logic/index.md)
+
+- [Propositional Logic and Logical Equivalence](03-mathematical-logic/01-propositional-logic-and-logical-equivalence.md) — Propositions and the connectives not, and, or, exclusive or, implication and if and only if; truth tables, tautologies and logical equivalence; implication and its converse, inverse and contrapositive; valid and invalid arguments; and satisfiability. *(Drafted)*
+- [Predicate Logic, Quantifiers and First-Order Logic](03-mathematical-logic/02-predicate-logic-quantifiers-and-first-order-logic.md) — Predicates and the quantifiers for all and there exists: evaluating them over finite domains, nesting and negating them, translating English into logic, writing relation properties as quantified sentences, and first-order logic as the language of specifications and database queries. *(Drafted)*
+- [Proof Techniques and Formal Reasoning](03-mathematical-logic/03-proof-techniques-and-formal-reasoning.md) — What a proof is and how to write one: direct proof, proof by contrapositive, proof by contradiction, cases and counterexamples, followed by rules of inference, formal proofs that a program can check, and the difference between truth and derivability. *(Drafted)*
 
 <details><summary>Syllabus topics in this chapter (10)</summary>
 
-- `02.03.01` Propositional logic — *not started*
-- `02.03.02` Predicate logic — *not started*
-- `02.03.03` First-order logic — *not started*
-- `02.03.04` Quantifiers — *not started*
-- `02.03.05` Logical equivalence — *not started*
-- `02.03.06` Proof techniques — *not started*
-- `02.03.07` Direct proof — *not started*
-- `02.03.08` Contradiction — *not started*
-- `02.03.09` Contrapositive — *not started*
-- `02.03.10` Formal reasoning — *not started*
+- `02.03.01` Propositional logic — [Propositional Logic and Logical Equivalence](03-mathematical-logic/01-propositional-logic-and-logical-equivalence.md)
+- `02.03.02` Predicate logic — [Predicate Logic, Quantifiers and First-Order Logic](03-mathematical-logic/02-predicate-logic-quantifiers-and-first-order-logic.md)
+- `02.03.03` First-order logic — [Predicate Logic, Quantifiers and First-Order Logic](03-mathematical-logic/02-predicate-logic-quantifiers-and-first-order-logic.md)
+- `02.03.04` Quantifiers — [Predicate Logic, Quantifiers and First-Order Logic](03-mathematical-logic/02-predicate-logic-quantifiers-and-first-order-logic.md)
+- `02.03.05` Logical equivalence — [Propositional Logic and Logical Equivalence](03-mathematical-logic/01-propositional-logic-and-logical-equivalence.md)
+- `02.03.06` Proof techniques — [Proof Techniques and Formal Reasoning](03-mathematical-logic/03-proof-techniques-and-formal-reasoning.md)
+- `02.03.07` Direct proof — [Proof Techniques and Formal Reasoning](03-mathematical-logic/03-proof-techniques-and-formal-reasoning.md)
+- `02.03.08` Contradiction — [Proof Techniques and Formal Reasoning](03-mathematical-logic/03-proof-techniques-and-formal-reasoning.md)
+- `02.03.09` Contrapositive — [Proof Techniques and Formal Reasoning](03-mathematical-logic/03-proof-techniques-and-formal-reasoning.md)
+- `02.03.10` Formal reasoning — [Proof Techniques and Formal Reasoning](03-mathematical-logic/03-proof-techniques-and-formal-reasoning.md)
 
 </details>
 
@@ -279,7 +283,7 @@ Chapter index: [Chapter 2](02-discrete-mathematics/index.md)
 
 1. Chapter 1 — [Basic mathematics](01-basic-mathematics/index.md)
 2. Chapter 2 — [Discrete mathematics](02-discrete-mathematics/index.md)
-3. Chapter 3 — Mathematical logic
+3. Chapter 3 — [Mathematical logic](03-mathematical-logic/index.md)
 4. Chapter 4 — Graph theory
 5. Chapter 5 — Linear algebra
 6. Chapter 6 — Probability
