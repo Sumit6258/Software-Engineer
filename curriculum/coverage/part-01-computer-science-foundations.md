@@ -157,21 +157,21 @@ Subject status: **In progress** · [Subject index](../../docs/01-computer-scienc
 
 ### 2.4 Graph theory
 
-11 topics · 0 drafted or better
+11 topics · 11 drafted or better
 
 | ID | Topic | Documented in / planned location | Status |
 | --- | --- | --- | --- |
-| `02.04.01` | Vertices and edges | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/` | Not started |
-| `02.04.02` | Directed and undirected graphs | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/` | Not started |
-| `02.04.03` | Weighted graphs | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/` | Not started |
-| `02.04.04` | Trees | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/` | Not started |
-| `02.04.05` | Cycles | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/` | Not started |
-| `02.04.06` | Connected components | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/` | Not started |
-| `02.04.07` | Bipartite graphs | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/` | Not started |
-| `02.04.08` | Graph coloring | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/` | Not started |
-| `02.04.09` | Planar graphs | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/` | Not started |
-| `02.04.10` | Eulerian and Hamiltonian paths | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/` | Not started |
-| `02.04.11` | Network flow | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/` | Not started |
+| `02.04.01` | Vertices and edges | [Graphs: Vertices, Edges, Directions and Weights](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/01-graphs-directed-undirected-and-weighted.md) | Drafted |
+| `02.04.02` | Directed and undirected graphs | [Graphs: Vertices, Edges, Directions and Weights](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/01-graphs-directed-undirected-and-weighted.md) | Drafted |
+| `02.04.03` | Weighted graphs | [Graphs: Vertices, Edges, Directions and Weights](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/01-graphs-directed-undirected-and-weighted.md) | Drafted |
+| `02.04.04` | Trees | [Trees, Cycles and Connected Components](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/02-trees-cycles-and-connected-components.md) | Drafted |
+| `02.04.05` | Cycles | [Trees, Cycles and Connected Components](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/02-trees-cycles-and-connected-components.md) | Drafted |
+| `02.04.06` | Connected components | [Trees, Cycles and Connected Components](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/02-trees-cycles-and-connected-components.md) | Drafted |
+| `02.04.07` | Bipartite graphs | [Bipartite Graphs, Coloring and Planar Graphs](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/03-bipartite-graphs-coloring-and-planar-graphs.md) | Drafted |
+| `02.04.08` | Graph coloring | [Bipartite Graphs, Coloring and Planar Graphs](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/03-bipartite-graphs-coloring-and-planar-graphs.md) | Drafted |
+| `02.04.09` | Planar graphs | [Bipartite Graphs, Coloring and Planar Graphs](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/03-bipartite-graphs-coloring-and-planar-graphs.md) | Drafted |
+| `02.04.10` | Eulerian and Hamiltonian paths | [Eulerian and Hamiltonian Paths and Network Flow](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/04-eulerian-hamiltonian-paths-and-network-flow.md) | Drafted |
+| `02.04.11` | Network flow | [Eulerian and Hamiltonian Paths and Network Flow](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/04-eulerian-hamiltonian-paths-and-network-flow.md) | Drafted |
 
 ### 2.5 Linear algebra
 

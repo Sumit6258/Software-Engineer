@@ -457,5 +457,5 @@ print("7. first bad line =", check_proof([conj(p, q), implies(p, r)], proof))
 
 ## Navigation
 
-**Previous:** [Predicate Logic, Quantifiers and First-Order Logic](02-predicate-logic-quantifiers-and-first-order-logic.md) · **Up:** [Chapter 3: Mathematical logic](index.md) · **Next:** [subject index](../index.md)
+**Previous:** [Predicate Logic, Quantifiers and First-Order Logic](02-predicate-logic-quantifiers-and-first-order-logic.md) · **Up:** [Chapter 3: Mathematical logic](index.md) · **Next:** [Graphs: Vertices, Edges, Directions and Weights](../04-graph-theory/01-graphs-directed-undirected-and-weighted.md)
 <!-- END FOOTER -->

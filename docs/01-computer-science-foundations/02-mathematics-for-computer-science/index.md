@@ -9,7 +9,7 @@ subject: 2
 
 > [Home](../../../README.md) › [Part I — Computer Science Foundations](../index.md) › Subject 2
 
-- **Status:** In progress (29 of 101 syllabus topics have a drafted lesson)
+- **Status:** In progress (40 of 101 syllabus topics have a drafted lesson)
 - **Source tags:** Beginner → Research level
 - **Syllabus size:** 10 chapters, 101 topics
 
@@ -44,7 +44,7 @@ flowchart TD
     class C1 dr;
     class C2 dr;
     class C3 dr;
-    class C4 ns;
+    class C4 dr;
     class C5 ns;
     class C6 ns;
     class C7 ns;
@@ -132,23 +132,28 @@ Chapter index: [Chapter 3](03-mathematical-logic/index.md)
 
 ### Chapter 4: Graph theory
 
-11 topics · status: **Not started**
+11 topics · status: **Drafted**
 
-*Planned location:* `docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/`. No lessons yet.
+Chapter index: [Chapter 4](04-graph-theory/index.md)
+
+- [Graphs: Vertices, Edges, Directions and Weights](04-graph-theory/01-graphs-directed-undirected-and-weighted.md) — Graphs as vertices joined by edges: undirected, directed and weighted graphs, degree and the handshake lemma, complete graphs, walks and reachability, and the edge list, adjacency list and adjacency matrix representations. *(Drafted)*
+- [Trees, Cycles and Connected Components](04-graph-theory/02-trees-cycles-and-connected-components.md) — Connected components and how to find them, cycles and directed acyclic graphs with topological order, trees and their equivalent characterizations, Cayley's formula, rooted and binary trees, and spanning trees with Kruskal's algorithm. *(Drafted)*
+- [Bipartite Graphs, Coloring and Planar Graphs](04-graph-theory/03-bipartite-graphs-coloring-and-planar-graphs.md) — Bipartite graphs and the odd-cycle test, matchings and Hall's condition, proper coloring and the chromatic number with greedy coloring, and planar graphs with Euler's formula, the bounds it implies, and the five regular polyhedra. *(Drafted)*
+- [Eulerian and Hamiltonian Paths and Network Flow](04-graph-theory/04-eulerian-hamiltonian-paths-and-network-flow.md) — Euler trails that use every edge once and the degree criterion that decides them, Hamiltonian cycles that visit every vertex once and why they are hard, and network flow with the max-flow min-cut theorem, the Edmonds-Karp algorithm and bipartite matching. *(Drafted)*
 
 <details><summary>Syllabus topics in this chapter (11)</summary>
 
-- `02.04.01` Vertices and edges — *not started*
-- `02.04.02` Directed and undirected graphs — *not started*
-- `02.04.03` Weighted graphs — *not started*
-- `02.04.04` Trees — *not started*
-- `02.04.05` Cycles — *not started*
-- `02.04.06` Connected components — *not started*
-- `02.04.07` Bipartite graphs — *not started*
-- `02.04.08` Graph coloring — *not started*
-- `02.04.09` Planar graphs — *not started*
-- `02.04.10` Eulerian and Hamiltonian paths — *not started*
-- `02.04.11` Network flow — *not started*
+- `02.04.01` Vertices and edges — [Graphs: Vertices, Edges, Directions and Weights](04-graph-theory/01-graphs-directed-undirected-and-weighted.md)
+- `02.04.02` Directed and undirected graphs — [Graphs: Vertices, Edges, Directions and Weights](04-graph-theory/01-graphs-directed-undirected-and-weighted.md)
+- `02.04.03` Weighted graphs — [Graphs: Vertices, Edges, Directions and Weights](04-graph-theory/01-graphs-directed-undirected-and-weighted.md)
+- `02.04.04` Trees — [Trees, Cycles and Connected Components](04-graph-theory/02-trees-cycles-and-connected-components.md)
+- `02.04.05` Cycles — [Trees, Cycles and Connected Components](04-graph-theory/02-trees-cycles-and-connected-components.md)
+- `02.04.06` Connected components — [Trees, Cycles and Connected Components](04-graph-theory/02-trees-cycles-and-connected-components.md)
+- `02.04.07` Bipartite graphs — [Bipartite Graphs, Coloring and Planar Graphs](04-graph-theory/03-bipartite-graphs-coloring-and-planar-graphs.md)
+- `02.04.08` Graph coloring — [Bipartite Graphs, Coloring and Planar Graphs](04-graph-theory/03-bipartite-graphs-coloring-and-planar-graphs.md)
+- `02.04.09` Planar graphs — [Bipartite Graphs, Coloring and Planar Graphs](04-graph-theory/03-bipartite-graphs-coloring-and-planar-graphs.md)
+- `02.04.10` Eulerian and Hamiltonian paths — [Eulerian and Hamiltonian Paths and Network Flow](04-graph-theory/04-eulerian-hamiltonian-paths-and-network-flow.md)
+- `02.04.11` Network flow — [Eulerian and Hamiltonian Paths and Network Flow](04-graph-theory/04-eulerian-hamiltonian-paths-and-network-flow.md)
 
 </details>
 
@@ -284,7 +289,7 @@ Chapter index: [Chapter 3](03-mathematical-logic/index.md)
 1. Chapter 1 — [Basic mathematics](01-basic-mathematics/index.md)
 2. Chapter 2 — [Discrete mathematics](02-discrete-mathematics/index.md)
 3. Chapter 3 — [Mathematical logic](03-mathematical-logic/index.md)
-4. Chapter 4 — Graph theory
+4. Chapter 4 — [Graph theory](04-graph-theory/index.md)
 5. Chapter 5 — Linear algebra
 6. Chapter 6 — Probability
 7. Chapter 7 — Statistics

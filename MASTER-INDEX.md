@@ -6,7 +6,7 @@ Navigation across the entire library: all 15 parts, all 64 numbered subject area
 
 **Quick links:** [Start here](START-HERE.md) · [Learning paths](LEARNING-PATHS.md) · [Knowledge graph](KNOWLEDGE-GRAPH.md) · [Coverage matrix](curriculum/coverage-matrix.md) · [Progress](PROGRESS.md)
 
-**State:** 80 of 3032 subject topics have a drafted lesson.
+**State:** 91 of 3032 subject topics have a drafted lesson.
 
 ## [Part I — Computer Science Foundations](docs/01-computer-science-foundations/index.md)
 
@@ -54,7 +54,11 @@ Navigation across the entire library: all 15 parts, all 64 numbered subject area
     - [Propositional Logic and Logical Equivalence](docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/01-propositional-logic-and-logical-equivalence.md) *(Drafted)*
     - [Predicate Logic, Quantifiers and First-Order Logic](docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/02-predicate-logic-quantifiers-and-first-order-logic.md) *(Drafted)*
     - [Proof Techniques and Formal Reasoning](docs/01-computer-science-foundations/02-mathematics-for-computer-science/03-mathematical-logic/03-proof-techniques-and-formal-reasoning.md) *(Drafted)*
-  - Chapter 4: Graph theory *(planned)*
+  - [Chapter 4: Graph theory](docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/index.md)
+    - [Graphs: Vertices, Edges, Directions and Weights](docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/01-graphs-directed-undirected-and-weighted.md) *(Drafted)*
+    - [Trees, Cycles and Connected Components](docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/02-trees-cycles-and-connected-components.md) *(Drafted)*
+    - [Bipartite Graphs, Coloring and Planar Graphs](docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/03-bipartite-graphs-coloring-and-planar-graphs.md) *(Drafted)*
+    - [Eulerian and Hamiltonian Paths and Network Flow](docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/04-eulerian-hamiltonian-paths-and-network-flow.md) *(Drafted)*
   - Chapter 5: Linear algebra *(planned)*
   - Chapter 6: Probability *(planned)*
   - Chapter 7: Statistics *(planned)*
