@@ -9,7 +9,7 @@ subject: 2
 
 > [Home](../../../README.md) › [Part I — Computer Science Foundations](../index.md) › Subject 2
 
-- **Status:** In progress (40 of 101 syllabus topics have a drafted lesson)
+- **Status:** In progress (52 of 101 syllabus topics have a drafted lesson)
 - **Source tags:** Beginner → Research level
 - **Syllabus size:** 10 chapters, 101 topics
 
@@ -45,7 +45,7 @@ flowchart TD
     class C2 dr;
     class C3 dr;
     class C4 dr;
-    class C5 ns;
+    class C5 dr;
     class C6 ns;
     class C7 ns;
     class C8 ns;
@@ -159,24 +159,30 @@ Chapter index: [Chapter 4](04-graph-theory/index.md)
 
 ### Chapter 5: Linear algebra
 
-12 topics · status: **Not started**
+12 topics · status: **Drafted**
 
-*Planned location:* `docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/`. No lessons yet.
+Chapter index: [Chapter 5](05-linear-algebra/index.md)
+
+- [Scalars, Vectors and Matrices](05-linear-algebra/01-scalars-vectors-and-matrices.md) — Scalars, vectors and matrices; vector addition, scaling and the dot product with length, angle and projection; matrices, transposes and special matrices; and how to store them in code and check their rules exactly. *(Drafted)*
+- [Matrix Multiplication and Transformations](05-linear-algebra/02-matrix-multiplication-and-transformations.md) — The matrix-vector and matrix-matrix products, their properties and cost, matrix powers and the Fibonacci numbers, and matrices as linear transformations: scaling, reflection, shear, rotation and translation by homogeneous coordinates. *(Drafted)*
+- [Determinants, Eigenvalues and Eigenvectors](05-linear-algebra/03-determinants-eigenvalues-and-eigenvectors.md) — Determinants as signed scale factors and the test for invertibility, computed by cofactors and by elimination; eigenvalues and eigenvectors from the characteristic polynomial; diagonalization and matrix powers; and PageRank as an eigenvector problem. *(Drafted)*
+- [Vector Spaces and Linear Independence](05-linear-algebra/04-vector-spaces-and-linear-independence.md) — Vector spaces and subspaces, span, linear independence, basis and dimension; Gaussian elimination, rank, nullspace and the rank-nullity theorem; solving linear systems; and vector spaces over GF(2), with the Hamming code and XOR parity. *(Drafted)*
+- [Singular Value Decomposition and Tensors](05-linear-algebra/05-singular-value-decomposition-and-tensors.md) — The singular value decomposition of any matrix, its geometry, and best low-rank approximation; and tensors as multi-dimensional arrays, with outer products, contraction, broadcasting and Einstein summation. *(Drafted)*
 
 <details><summary>Syllabus topics in this chapter (12)</summary>
 
-- `02.05.01` Scalars — *not started*
-- `02.05.02` Vectors — *not started*
-- `02.05.03` Matrices — *not started*
-- `02.05.04` Matrix multiplication — *not started*
-- `02.05.05` Matrix transformations — *not started*
-- `02.05.06` Determinants — *not started*
-- `02.05.07` Eigenvalues — *not started*
-- `02.05.08` Eigenvectors — *not started*
-- `02.05.09` Vector spaces — *not started*
-- `02.05.10` Linear independence — *not started*
-- `02.05.11` Singular value decomposition — *not started*
-- `02.05.12` Tensor algebra — *not started*
+- `02.05.01` Scalars — [Scalars, Vectors and Matrices](05-linear-algebra/01-scalars-vectors-and-matrices.md)
+- `02.05.02` Vectors — [Scalars, Vectors and Matrices](05-linear-algebra/01-scalars-vectors-and-matrices.md)
+- `02.05.03` Matrices — [Scalars, Vectors and Matrices](05-linear-algebra/01-scalars-vectors-and-matrices.md)
+- `02.05.04` Matrix multiplication — [Matrix Multiplication and Transformations](05-linear-algebra/02-matrix-multiplication-and-transformations.md)
+- `02.05.05` Matrix transformations — [Matrix Multiplication and Transformations](05-linear-algebra/02-matrix-multiplication-and-transformations.md)
+- `02.05.06` Determinants — [Determinants, Eigenvalues and Eigenvectors](05-linear-algebra/03-determinants-eigenvalues-and-eigenvectors.md)
+- `02.05.07` Eigenvalues — [Determinants, Eigenvalues and Eigenvectors](05-linear-algebra/03-determinants-eigenvalues-and-eigenvectors.md)
+- `02.05.08` Eigenvectors — [Determinants, Eigenvalues and Eigenvectors](05-linear-algebra/03-determinants-eigenvalues-and-eigenvectors.md)
+- `02.05.09` Vector spaces — [Vector Spaces and Linear Independence](05-linear-algebra/04-vector-spaces-and-linear-independence.md)
+- `02.05.10` Linear independence — [Vector Spaces and Linear Independence](05-linear-algebra/04-vector-spaces-and-linear-independence.md)
+- `02.05.11` Singular value decomposition — [Singular Value Decomposition and Tensors](05-linear-algebra/05-singular-value-decomposition-and-tensors.md)
+- `02.05.12` Tensor algebra — [Singular Value Decomposition and Tensors](05-linear-algebra/05-singular-value-decomposition-and-tensors.md)
 
 </details>
 
@@ -290,7 +296,7 @@ Chapter index: [Chapter 4](04-graph-theory/index.md)
 2. Chapter 2 — [Discrete mathematics](02-discrete-mathematics/index.md)
 3. Chapter 3 — [Mathematical logic](03-mathematical-logic/index.md)
 4. Chapter 4 — [Graph theory](04-graph-theory/index.md)
-5. Chapter 5 — Linear algebra
+5. Chapter 5 — [Linear algebra](05-linear-algebra/index.md)
 6. Chapter 6 — Probability
 7. Chapter 7 — Statistics
 8. Chapter 8 — Calculus

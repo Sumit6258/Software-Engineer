@@ -6,7 +6,7 @@ Navigation across the entire library: all 15 parts, all 64 numbered subject area
 
 **Quick links:** [Start here](START-HERE.md) · [Learning paths](LEARNING-PATHS.md) · [Knowledge graph](KNOWLEDGE-GRAPH.md) · [Coverage matrix](curriculum/coverage-matrix.md) · [Progress](PROGRESS.md)
 
-**State:** 91 of 3032 subject topics have a drafted lesson.
+**State:** 103 of 3032 subject topics have a drafted lesson.
 
 ## [Part I — Computer Science Foundations](docs/01-computer-science-foundations/index.md)
 
@@ -59,7 +59,12 @@ Navigation across the entire library: all 15 parts, all 64 numbered subject area
     - [Trees, Cycles and Connected Components](docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/02-trees-cycles-and-connected-components.md) *(Drafted)*
     - [Bipartite Graphs, Coloring and Planar Graphs](docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/03-bipartite-graphs-coloring-and-planar-graphs.md) *(Drafted)*
     - [Eulerian and Hamiltonian Paths and Network Flow](docs/01-computer-science-foundations/02-mathematics-for-computer-science/04-graph-theory/04-eulerian-hamiltonian-paths-and-network-flow.md) *(Drafted)*
-  - Chapter 5: Linear algebra *(planned)*
+  - [Chapter 5: Linear algebra](docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/index.md)
+    - [Scalars, Vectors and Matrices](docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/01-scalars-vectors-and-matrices.md) *(Drafted)*
+    - [Matrix Multiplication and Transformations](docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/02-matrix-multiplication-and-transformations.md) *(Drafted)*
+    - [Determinants, Eigenvalues and Eigenvectors](docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/03-determinants-eigenvalues-and-eigenvectors.md) *(Drafted)*
+    - [Vector Spaces and Linear Independence](docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/04-vector-spaces-and-linear-independence.md) *(Drafted)*
+    - [Singular Value Decomposition and Tensors](docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/05-singular-value-decomposition-and-tensors.md) *(Drafted)*
   - Chapter 6: Probability *(planned)*
   - Chapter 7: Statistics *(planned)*
   - Chapter 8: Calculus *(planned)*

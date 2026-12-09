@@ -85,8 +85,8 @@ Each chapter directory corresponds to one group in the source syllabus, so the d
 | Numbered subject areas | 64 |
 | Chapters (groups) in the syllabus | 246 |
 | Syllabus topics inside the 64 subjects | 3032 |
-| Lessons written | 37 |
-| Topics covered by a drafted-or-better lesson | 91 of 3032 (3.0%) |
+| Lessons written | 42 |
+| Topics covered by a drafted-or-better lesson | 103 of 3032 (3.4%) |
 | Topics reviewed or complete | 0 |
 <!-- END STATS -->
 

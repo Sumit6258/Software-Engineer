@@ -574,5 +574,5 @@ print("8. cut capacities for {s}, {s,a}, {s,a,b}:", cut({"s"}), cut({"s", "a"}),
 
 ## Navigation
 
-**Previous:** [Bipartite Graphs, Coloring and Planar Graphs](03-bipartite-graphs-coloring-and-planar-graphs.md) · **Up:** [Chapter 4: Graph theory](index.md) · **Next:** [subject index](../index.md)
+**Previous:** [Bipartite Graphs, Coloring and Planar Graphs](03-bipartite-graphs-coloring-and-planar-graphs.md) · **Up:** [Chapter 4: Graph theory](index.md) · **Next:** [Scalars, Vectors and Matrices](../05-linear-algebra/01-scalars-vectors-and-matrices.md)
 <!-- END FOOTER -->

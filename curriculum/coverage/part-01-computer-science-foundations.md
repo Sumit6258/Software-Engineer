@@ -175,22 +175,22 @@ Subject status: **In progress** · [Subject index](../../docs/01-computer-scienc
 
 ### 2.5 Linear algebra
 
-12 topics · 0 drafted or better
+12 topics · 12 drafted or better
 
 | ID | Topic | Documented in / planned location | Status |
 | --- | --- | --- | --- |
-| `02.05.01` | Scalars | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/` | Not started |
-| `02.05.02` | Vectors | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/` | Not started |
-| `02.05.03` | Matrices | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/` | Not started |
-| `02.05.04` | Matrix multiplication | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/` | Not started |
-| `02.05.05` | Matrix transformations | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/` | Not started |
-| `02.05.06` | Determinants | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/` | Not started |
-| `02.05.07` | Eigenvalues | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/` | Not started |
-| `02.05.08` | Eigenvectors | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/` | Not started |
-| `02.05.09` | Vector spaces | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/` | Not started |
-| `02.05.10` | Linear independence | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/` | Not started |
-| `02.05.11` | Singular value decomposition | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/` | Not started |
-| `02.05.12` | Tensor algebra | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/` | Not started |
+| `02.05.01` | Scalars | [Scalars, Vectors and Matrices](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/01-scalars-vectors-and-matrices.md) | Drafted |
+| `02.05.02` | Vectors | [Scalars, Vectors and Matrices](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/01-scalars-vectors-and-matrices.md) | Drafted |
+| `02.05.03` | Matrices | [Scalars, Vectors and Matrices](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/01-scalars-vectors-and-matrices.md) | Drafted |
+| `02.05.04` | Matrix multiplication | [Matrix Multiplication and Transformations](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/02-matrix-multiplication-and-transformations.md) | Drafted |
+| `02.05.05` | Matrix transformations | [Matrix Multiplication and Transformations](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/02-matrix-multiplication-and-transformations.md) | Drafted |
+| `02.05.06` | Determinants | [Determinants, Eigenvalues and Eigenvectors](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/03-determinants-eigenvalues-and-eigenvectors.md) | Drafted |
+| `02.05.07` | Eigenvalues | [Determinants, Eigenvalues and Eigenvectors](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/03-determinants-eigenvalues-and-eigenvectors.md) | Drafted |
+| `02.05.08` | Eigenvectors | [Determinants, Eigenvalues and Eigenvectors](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/03-determinants-eigenvalues-and-eigenvectors.md) | Drafted |
+| `02.05.09` | Vector spaces | [Vector Spaces and Linear Independence](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/04-vector-spaces-and-linear-independence.md) | Drafted |
+| `02.05.10` | Linear independence | [Vector Spaces and Linear Independence](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/04-vector-spaces-and-linear-independence.md) | Drafted |
+| `02.05.11` | Singular value decomposition | [Singular Value Decomposition and Tensors](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/05-singular-value-decomposition-and-tensors.md) | Drafted |
+| `02.05.12` | Tensor algebra | [Singular Value Decomposition and Tensors](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/05-singular-value-decomposition-and-tensors.md) | Drafted |
 
 ### 2.6 Probability
 
