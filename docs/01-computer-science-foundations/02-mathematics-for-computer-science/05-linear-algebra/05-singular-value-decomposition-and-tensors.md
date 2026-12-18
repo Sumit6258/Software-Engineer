@@ -494,5 +494,5 @@ print("   batch product:", einsum("bij,bjk->bik", P, Q), "| shape", shape(einsum
 
 ## Navigation
 
-**Previous:** [Vector Spaces and Linear Independence](04-vector-spaces-and-linear-independence.md) · **Up:** [Chapter 5: Linear algebra](index.md) · **Next:** [subject index](../index.md)
+**Previous:** [Vector Spaces and Linear Independence](04-vector-spaces-and-linear-independence.md) · **Up:** [Chapter 5: Linear algebra](index.md) · **Next:** [Random Variables and Probability Distributions](../06-probability/01-random-variables-and-probability-distributions.md)
 <!-- END FOOTER -->

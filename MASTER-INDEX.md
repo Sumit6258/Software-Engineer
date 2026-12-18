@@ -6,7 +6,7 @@ Navigation across the entire library: all 15 parts, all 64 numbered subject area
 
 **Quick links:** [Start here](START-HERE.md) · [Learning paths](LEARNING-PATHS.md) · [Knowledge graph](KNOWLEDGE-GRAPH.md) · [Coverage matrix](curriculum/coverage-matrix.md) · [Progress](PROGRESS.md)
 
-**State:** 103 of 3032 subject topics have a drafted lesson.
+**State:** 113 of 3032 subject topics have a drafted lesson.
 
 ## [Part I — Computer Science Foundations](docs/01-computer-science-foundations/index.md)
 
@@ -65,7 +65,11 @@ Navigation across the entire library: all 15 parts, all 64 numbered subject area
     - [Determinants, Eigenvalues and Eigenvectors](docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/03-determinants-eigenvalues-and-eigenvectors.md) *(Drafted)*
     - [Vector Spaces and Linear Independence](docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/04-vector-spaces-and-linear-independence.md) *(Drafted)*
     - [Singular Value Decomposition and Tensors](docs/01-computer-science-foundations/02-mathematics-for-computer-science/05-linear-algebra/05-singular-value-decomposition-and-tensors.md) *(Drafted)*
-  - Chapter 6: Probability *(planned)*
+  - [Chapter 6: Probability](docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/index.md)
+    - [Random Variables and Probability Distributions](docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/01-random-variables-and-probability-distributions.md) *(Drafted)*
+    - [Conditional Probability, Bayes' Theorem and Independence](docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/02-conditional-probability-bayes-theorem-and-independence.md) *(Drafted)*
+    - [Expected Value, Variance and Standard Deviation](docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/03-expected-value-variance-and-standard-deviation.md) *(Drafted)*
+    - [Markov Chains and Bayesian Inference](docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/04-markov-chains-and-bayesian-inference.md) *(Drafted)*
   - Chapter 7: Statistics *(planned)*
   - Chapter 8: Calculus *(planned)*
   - Chapter 9: Numerical mathematics *(planned)*

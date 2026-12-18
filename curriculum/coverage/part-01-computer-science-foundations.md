@@ -194,20 +194,20 @@ Subject status: **In progress** · [Subject index](../../docs/01-computer-scienc
 
 ### 2.6 Probability
 
-10 topics · 0 drafted or better
+10 topics · 10 drafted or better
 
 | ID | Topic | Documented in / planned location | Status |
 | --- | --- | --- | --- |
-| `02.06.01` | Random variables | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/` | Not started |
-| `02.06.02` | Probability distributions | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/` | Not started |
-| `02.06.03` | Conditional probability | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/` | Not started |
-| `02.06.04` | Bayes' theorem | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/` | Not started |
-| `02.06.05` | Independent events | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/` | Not started |
-| `02.06.06` | Expected values | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/` | Not started |
-| `02.06.07` | Variance | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/` | Not started |
-| `02.06.08` | Standard deviation | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/` | Not started |
-| `02.06.09` | Markov chains | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/` | Not started |
-| `02.06.10` | Bayesian inference | `docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/` | Not started |
+| `02.06.01` | Random variables | [Random Variables and Probability Distributions](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/01-random-variables-and-probability-distributions.md) | Drafted |
+| `02.06.02` | Probability distributions | [Random Variables and Probability Distributions](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/01-random-variables-and-probability-distributions.md) | Drafted |
+| `02.06.03` | Conditional probability | [Conditional Probability, Bayes' Theorem and Independence](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/02-conditional-probability-bayes-theorem-and-independence.md) | Drafted |
+| `02.06.04` | Bayes' theorem | [Conditional Probability, Bayes' Theorem and Independence](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/02-conditional-probability-bayes-theorem-and-independence.md) | Drafted |
+| `02.06.05` | Independent events | [Conditional Probability, Bayes' Theorem and Independence](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/02-conditional-probability-bayes-theorem-and-independence.md) | Drafted |
+| `02.06.06` | Expected values | [Expected Value, Variance and Standard Deviation](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/03-expected-value-variance-and-standard-deviation.md) | Drafted |
+| `02.06.07` | Variance | [Expected Value, Variance and Standard Deviation](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/03-expected-value-variance-and-standard-deviation.md) | Drafted |
+| `02.06.08` | Standard deviation | [Expected Value, Variance and Standard Deviation](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/03-expected-value-variance-and-standard-deviation.md) | Drafted |
+| `02.06.09` | Markov chains | [Markov Chains and Bayesian Inference](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/04-markov-chains-and-bayesian-inference.md) | Drafted |
+| `02.06.10` | Bayesian inference | [Markov Chains and Bayesian Inference](../../docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/04-markov-chains-and-bayesian-inference.md) | Drafted |
 
 ### 2.7 Statistics
 

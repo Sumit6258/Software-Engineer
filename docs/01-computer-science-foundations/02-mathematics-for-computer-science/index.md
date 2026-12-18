@@ -9,7 +9,7 @@ subject: 2
 
 > [Home](../../../README.md) › [Part I — Computer Science Foundations](../index.md) › Subject 2
 
-- **Status:** In progress (52 of 101 syllabus topics have a drafted lesson)
+- **Status:** In progress (62 of 101 syllabus topics have a drafted lesson)
 - **Source tags:** Beginner → Research level
 - **Syllabus size:** 10 chapters, 101 topics
 
@@ -46,7 +46,7 @@ flowchart TD
     class C3 dr;
     class C4 dr;
     class C5 dr;
-    class C6 ns;
+    class C6 dr;
     class C7 ns;
     class C8 ns;
     class C9 ns;
@@ -188,22 +188,27 @@ Chapter index: [Chapter 5](05-linear-algebra/index.md)
 
 ### Chapter 6: Probability
 
-10 topics · status: **Not started**
+10 topics · status: **Drafted**
 
-*Planned location:* `docs/01-computer-science-foundations/02-mathematics-for-computer-science/06-probability/`. No lessons yet.
+Chapter index: [Chapter 6](06-probability/index.md)
+
+- [Random Variables and Probability Distributions](06-probability/01-random-variables-and-probability-distributions.md) — Sample spaces, events and the axioms of probability; random variables, mass functions and distribution functions; the uniform, Bernoulli, binomial and geometric distributions; and continuous random variables with the normal distribution. *(Drafted)*
+- [Conditional Probability, Bayes' Theorem and Independence](06-probability/02-conditional-probability-bayes-theorem-and-independence.md) — Conditional probability, the multiplication rule and the law of total probability; Bayes' theorem with the base-rate fallacy, the Monty Hall problem and a naive Bayes spam filter; and independent events, including pairwise versus mutual independence and the reliability of systems. *(Drafted)*
+- [Expected Value, Variance and Standard Deviation](06-probability/03-expected-value-variance-and-standard-deviation.md) — Expected value and linearity of expectation, variance and standard deviation, Markov's and Chebyshev's inequalities, the law of large numbers and the central limit theorem, and the expected running time of randomized quicksort. *(Drafted)*
+- [Markov Chains and Bayesian Inference](06-probability/04-markov-chains-and-bayesian-inference.md) — Markov chains with transition matrices, multi-step probabilities, stationary distributions and absorbing chains such as the gambler's ruin; and Bayesian inference, updating a prior with data, with grid and Beta posteriors and the effect of the prior. *(Drafted)*
 
 <details><summary>Syllabus topics in this chapter (10)</summary>
 
-- `02.06.01` Random variables — *not started*
-- `02.06.02` Probability distributions — *not started*
-- `02.06.03` Conditional probability — *not started*
-- `02.06.04` Bayes' theorem — *not started*
-- `02.06.05` Independent events — *not started*
-- `02.06.06` Expected values — *not started*
-- `02.06.07` Variance — *not started*
-- `02.06.08` Standard deviation — *not started*
-- `02.06.09` Markov chains — *not started*
-- `02.06.10` Bayesian inference — *not started*
+- `02.06.01` Random variables — [Random Variables and Probability Distributions](06-probability/01-random-variables-and-probability-distributions.md)
+- `02.06.02` Probability distributions — [Random Variables and Probability Distributions](06-probability/01-random-variables-and-probability-distributions.md)
+- `02.06.03` Conditional probability — [Conditional Probability, Bayes' Theorem and Independence](06-probability/02-conditional-probability-bayes-theorem-and-independence.md)
+- `02.06.04` Bayes' theorem — [Conditional Probability, Bayes' Theorem and Independence](06-probability/02-conditional-probability-bayes-theorem-and-independence.md)
+- `02.06.05` Independent events — [Conditional Probability, Bayes' Theorem and Independence](06-probability/02-conditional-probability-bayes-theorem-and-independence.md)
+- `02.06.06` Expected values — [Expected Value, Variance and Standard Deviation](06-probability/03-expected-value-variance-and-standard-deviation.md)
+- `02.06.07` Variance — [Expected Value, Variance and Standard Deviation](06-probability/03-expected-value-variance-and-standard-deviation.md)
+- `02.06.08` Standard deviation — [Expected Value, Variance and Standard Deviation](06-probability/03-expected-value-variance-and-standard-deviation.md)
+- `02.06.09` Markov chains — [Markov Chains and Bayesian Inference](06-probability/04-markov-chains-and-bayesian-inference.md)
+- `02.06.10` Bayesian inference — [Markov Chains and Bayesian Inference](06-probability/04-markov-chains-and-bayesian-inference.md)
 
 </details>
 
@@ -297,7 +302,7 @@ Chapter index: [Chapter 5](05-linear-algebra/index.md)
 3. Chapter 3 — [Mathematical logic](03-mathematical-logic/index.md)
 4. Chapter 4 — [Graph theory](04-graph-theory/index.md)
 5. Chapter 5 — [Linear algebra](05-linear-algebra/index.md)
-6. Chapter 6 — Probability
+6. Chapter 6 — [Probability](06-probability/index.md)
 7. Chapter 7 — Statistics
 8. Chapter 8 — Calculus
 9. Chapter 9 — Numerical mathematics
